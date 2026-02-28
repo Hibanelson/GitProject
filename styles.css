@@ -27,12 +27,18 @@ h1 {
     margin-bottom: 20px;
     font-size: 28px;
 }
+h1:hover {
+    color: #667eea;
+}
 
 p {
     color: #666;
     margin-bottom: 30px;
     line-height: 1.6;
     font-size: 16px;
+}
+p:hover {
+    color: #764ba2;
 }
 
 button {
