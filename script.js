@@ -5,3 +5,7 @@ const alertButton = document.getElementById('alertButton');
 alertButton.addEventListener('click', function() {
     alert('Hello! Thanks you very much for clicking the button! 🎉');
 });
+document.querySelector("form").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Form submitted successfully!");
+});
